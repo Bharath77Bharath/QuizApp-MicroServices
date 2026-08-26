@@ -4,22 +4,6 @@ A comprehensive microservices-based quiz application built with **Spring Boot 4.
 
 ---
 
-## 📋 Table of Contents
-
-- [Project Overview](#project-overview)
-- [Microservices Architecture](#microservices-architecture)
-- [Tech Stack](#tech-stack)
-- [Folder Structure](#folder-structure)
-- [Core Concepts](#core-concepts)
-- [Installation & Setup](#installation--setup)
-- [Running the Services](#running-the-services)
-- [API Endpoints](#api-endpoints)
-- [Database Configuration](#database-configuration)
-- [Service Communication](#service-communication)
-- [License](#license)
-
----
-
 ## 🎯 Project Overview
 
 QuizApp is a distributed quiz application system that enables users to:
